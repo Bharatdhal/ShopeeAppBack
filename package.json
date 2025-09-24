@@ -1,0 +1,21 @@
+{
+  "name": "app-node",
+  "version": "1.0.0",
+  "description": "node apis for services",
+  "repository": {
+    "type": "git",
+    "url": "NA"
+  },
+  "license": "ISC",
+  "author": "Bharat",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "test app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
